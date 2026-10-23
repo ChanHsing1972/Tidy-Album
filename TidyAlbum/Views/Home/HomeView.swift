@@ -31,6 +31,7 @@ struct CleanHomeView: View {
             }
             .background(Color(uiColor: .systemGroupedBackground))
             .navigationTitle(settings.t("TidyAlbum"))
+            .toolbarTitleDisplayMode(.inlineLarge)
             .toolbar { homeToolbar }
         }
         .fullScreenCover(isPresented: $showsCleaning, onDismiss: cleaningDidDismiss) {
@@ -58,7 +59,6 @@ struct CleanHomeView: View {
                 }
                 .badge(manager.trashBin.count)
                 .id("trash-badge-\(manager.trashBin.count)")
-                .tint(.primary)
                 .accessibilityLabel(settings.t("Trash"))
             }
         }

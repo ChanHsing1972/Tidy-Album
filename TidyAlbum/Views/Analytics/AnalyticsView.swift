@@ -30,6 +30,7 @@ struct AnalyticsView: View {
             }
             .background(Color(uiColor: .systemBackground))
             .navigationTitle(settings.t("Analytics"))
+            .toolbarTitleDisplayMode(.inlineLarge)
             .toolbar { analyticsToolbar }
         }
         .confirmationDialog(
@@ -62,7 +63,6 @@ struct AnalyticsView: View {
             } label: {
                 Label("More", systemImage: "ellipsis")
             }
-            .tint(.primary)
             .accessibilityLabel(settings.t("More"))
         }
     }

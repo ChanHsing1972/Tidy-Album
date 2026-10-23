@@ -56,7 +56,6 @@ struct ContentView: View {
                     Label(settings.t("Settings"), systemImage: "gearshape")
                 }
         }
-        .tint(.blue)
         .environment(\.locale, settings.language.locale)
         .preferredColorScheme(settings.themeMode.colorScheme)
         .sheet(isPresented: $showsWelcome) {

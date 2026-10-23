@@ -33,6 +33,7 @@ struct PhotoCalendarView: View {
             .frame(maxWidth: .infinity, maxHeight: .infinity)
             .background(Color(uiColor: .systemGroupedBackground))
             .navigationTitle(settings.t("Photo Calendar"))
+            .toolbarTitleDisplayMode(.inlineLarge)
             .accessibilityIdentifier("tidyalbum.calendar")
         }
         .task(id: manager.calendarSnapshotID) { await reload() }

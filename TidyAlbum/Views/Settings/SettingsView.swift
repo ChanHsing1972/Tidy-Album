@@ -109,6 +109,7 @@ struct SettingsView: View {
             }
             .formStyle(.grouped)
             .navigationTitle(settings.t("Settings"))
+            .toolbarTitleDisplayMode(.inlineLarge)
             .confirmationDialog(
                 settings.t("Clear Viewed History?"),
                 isPresented: $showsClearViewedConfirmation,
